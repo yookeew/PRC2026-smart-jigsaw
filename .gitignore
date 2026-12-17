@@ -48,3 +48,4 @@ CLAUDE.md
 # OurAirports coordinates (public domain; screen only, PROGRESS.md §140) — re-fetch:
 # curl -o external-data/ourairports/airports.csv https://davidmegginson.github.io/ourairports-data/airports.csv
 external-data/ourairports/*.csv
+usaBTSdata/*.csv
