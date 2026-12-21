@@ -1,0 +1,8 @@
+{
+ "best_iter": 97,
+ "train_rows": 112561,
+ "train_rate": 0.039614075923277155,
+ "holdout_rows": 22289,
+ "holdout_rate": 0.03620620036789448,
+ "mean_p": 0.0374518105772761
+}
