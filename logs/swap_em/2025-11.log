@@ -1,0 +1,42 @@
+[    3s] train 2025-02..2025-12 (1,578,296 rows), early stopping on 2025-06
+[    3s]   scanner: Swap(apt='LIRF', kind='copy', ref='SCHED_TIME_UTC_mvt', offset=0, share=0.15669334746934754, in_band=0.8600421923829152)
+[    3s]   scanner: Swap(apt='LSZH', kind='copy', ref='SCHED_TIME_UTC_mvt', offset=180, share=0.03193759045464031, in_band=0.8203158101661412)
+[    3s]   scanner: Swap(apt='LFPG', kind='copy', ref='MVT_TIME_UTC_mvt', offset=-4, share=0.0002820278346915937, in_band=0.8970167414487331)
+[    6s] features (1578296, 67)
+[   12s]   EM {"airport": "LIRF", "round": 1, "loglik": -5.146303443919842, "change": 0.020772050297759623, "share": [0.84347, 0.15653], "nu": 5.0, "sigma": [136, 173, 212, 309]}
+[   13s]   EM {"airport": "LSZH", "round": 1, "loglik": -6.393832425169799, "change": 0.005547826990224128, "share": [0.9713, 0.0287], "nu": 5.0, "sigma": [97, 99, 121, 174]}
+[   15s]   EM {"airport": "LFPG", "round": 1, "loglik": -5.792478420034874, "change": 0.00021459012477023653, "share": [0.99999, 1e-05], "nu": 5.0, "sigma": [108, 137, 167, 230]}
+[   21s]   EM {"airport": "LIRF", "round": 2, "loglik": -5.135850468793548, "change": 0.005912003572208422, "share": [0.8457, 0.1543], "nu": 5.0, "sigma": [133, 168, 206, 297]}
+[   22s]   EM {"airport": "LSZH", "round": 2, "loglik": -6.393043941403244, "change": 0.0024257823732674894, "share": [0.97213, 0.02787], "nu": 5.0, "sigma": [97, 99, 120, 173]}
+[   23s]   EM {"airport": "LFPG", "round": 2, "loglik": -5.799046571645202, "change": 2.5353136994378656e-05, "share": [0.99998, 2e-05], "nu": 5.0, "sigma": [108, 136, 167, 230]}
+[   29s]   EM {"airport": "LIRF", "round": 3, "loglik": -5.1389617439710955, "change": 0.004367308447034043, "share": [0.84695, 0.15305], "nu": 5.0, "sigma": [133, 170, 207, 298]}
+[   30s]   EM {"airport": "LSZH", "round": 3, "loglik": -6.392004440786292, "change": 0.0021466022001438187, "share": [0.9726, 0.0274], "nu": 5.0, "sigma": [97, 98, 121, 173]}
+[   31s]   EM {"airport": "LFPG", "round": 3, "loglik": -5.795388283515204, "change": 1.4948405614927356e-05, "share": [1.0, 0.0], "nu": 5.0, "sigma": [109, 136, 167, 230]}
+[   37s]   EM {"airport": "LIRF", "round": 4, "loglik": -5.136104112729046, "change": 0.003918347687260134, "share": [0.84746, 0.15254], "nu": 5.0, "sigma": [134, 169, 206, 296]}
+[   38s]   EM {"airport": "LSZH", "round": 4, "loglik": -6.390623417236791, "change": 0.0021042617430354423, "share": [0.97282, 0.02718], "nu": 5.0, "sigma": [96, 99, 121, 173]}
+[   39s]   EM {"airport": "LFPG", "round": 4, "loglik": -5.789461041949326, "change": 3.75653130305691e-06, "share": [0.99999, 1e-05], "nu": 5.0, "sigma": [108, 136, 166, 229]}
+[   45s]   EM {"airport": "LIRF", "round": 5, "loglik": -5.136127570743647, "change": 0.0038291985730633197, "share": [0.84799, 0.15201], "nu": 5.0, "sigma": [133, 170, 205, 297]}
+[   46s]   EM {"airport": "LSZH", "round": 5, "loglik": -6.390467175233362, "change": 0.0020234875875542874, "share": [0.97293, 0.02707], "nu": 5.0, "sigma": [96, 98, 120, 173]}
+[   47s]   EM {"airport": "LFPG", "round": 5, "loglik": -5.7927869382276045, "change": 2.330099133305016e-06, "share": [0.99999, 1e-05], "nu": 5.0, "sigma": [109, 137, 167, 230]}
+[   54s]   EM {"airport": "LIRF", "round": 6, "loglik": -5.140642433296048, "change": 0.0037782391654040846, "share": [0.84837, 0.15163], "nu": 5.0, "sigma": [133, 168, 207, 296]}
+[   55s]   EM {"airport": "LSZH", "round": 6, "loglik": -6.388204176909638, "change": 0.0019869401380625843, "share": [0.97299, 0.02701], "nu": 5.0, "sigma": [97, 99, 121, 173]}
+[   56s]   EM {"airport": "LFPG", "round": 6, "loglik": -5.792848686098922, "change": 6.273884721328794e-06, "share": [0.99999, 1e-05], "nu": 5.0, "sigma": [108, 137, 166, 231]}
+[  176s] clean head direct: 1919 rounds
+[  601s] clean head flip: 7995 rounds
+[  604s] gate LIRF: 326 rounds
+[  606s] gate LSZH: 369 rounds
+[  608s] gate LFPG: 52 rounds
+[  723s] head EDDF: direct  direct 173.4  flip 912.5
+[  723s] head EDDM: direct  direct 177.1  flip 187.6
+[  723s] head EGLL: direct  direct 240.6  flip 251.5
+[  723s] head EHAM: direct  direct 156.9  flip 391.6
+[  723s] head LEBL: direct  direct 190.3  flip 231.9
+[  723s] head LEMD: direct  direct 183.3  flip 194.1
+[  723s] head LFPG: direct  direct 264.4  flip 561.0
+[  723s] head LIRF: flip  direct 969.0  flip 877.0
+[  723s] head LSZH: direct  direct 177.6  flip 334.3
+[  723s] head LTFM: direct  direct 223.3  flip 255.4
+[  824s] LIRF: mean P(swap) 0.155
+[  824s] LSZH: mean P(swap) 0.028
+[  824s] LFPG: mean P(swap) 0.000
+[  824s] done -> C:\Users\zhang\smart-jigsaw\cache\swap_em\em_2025-11.parquet
