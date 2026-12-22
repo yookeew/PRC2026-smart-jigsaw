@@ -1,0 +1,324 @@
+{
+ "train_months": [
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-08",
+  "2025-10",
+  "2025-11",
+  "2025-12"
+ ],
+ "valid": "2025-06",
+ "heads": {
+  "direct": 1890,
+  "flip": 8000
+ },
+ "choice": [
+  {
+   "airport": "EDDF",
+   "rmse_direct": 173.5,
+   "rmse_flip": 909.5,
+   "head": "direct"
+  },
+  {
+   "airport": "EDDM",
+   "rmse_direct": 178.1,
+   "rmse_flip": 185.8,
+   "head": "direct"
+  },
+  {
+   "airport": "EGLL",
+   "rmse_direct": 240.4,
+   "rmse_flip": 255.3,
+   "head": "direct"
+  },
+  {
+   "airport": "EHAM",
+   "rmse_direct": 157.2,
+   "rmse_flip": 385.8,
+   "head": "direct"
+  },
+  {
+   "airport": "LEBL",
+   "rmse_direct": 190.5,
+   "rmse_flip": 238.8,
+   "head": "direct"
+  },
+  {
+   "airport": "LEMD",
+   "rmse_direct": 184.2,
+   "rmse_flip": 195.9,
+   "head": "direct"
+  },
+  {
+   "airport": "LFPG",
+   "rmse_direct": 263.8,
+   "rmse_flip": 562.4,
+   "head": "direct"
+  },
+  {
+   "airport": "LIRF",
+   "rmse_direct": 950.2,
+   "rmse_flip": 869.5,
+   "head": "flip"
+  },
+  {
+   "airport": "LSZH",
+   "rmse_direct": 177.9,
+   "rmse_flip": 331.1,
+   "head": "direct"
+  },
+  {
+   "airport": "LTFM",
+   "rmse_direct": 223.6,
+   "rmse_flip": 253.4,
+   "head": "direct"
+  }
+ ],
+ "seconds": 828,
+ "swaps": [
+  {
+   "apt": "LIRF",
+   "kind": "copy",
+   "ref": "SCHED_TIME_UTC_mvt",
+   "offset": 0,
+   "share": 0.1601812979640755,
+   "in_band": 0.8597074926298423
+  },
+  {
+   "apt": "LIRF",
+   "kind": "copy",
+   "ref": "IOBT_flt",
+   "offset": -1499,
+   "share": 0.0010402790115630293,
+   "in_band": 0.8169703765908172
+  },
+  {
+   "apt": "LSZH",
+   "kind": "copy",
+   "ref": "SCHED_TIME_UTC_mvt",
+   "offset": 180,
+   "share": 0.033769336708563795,
+   "in_band": 0.8239833074418471
+  }
+ ],
+ "history": [
+  {
+   "airport": "LIRF",
+   "round": 1,
+   "loglik": -5.130174940135834,
+   "change": 0.02150153782833758,
+   "share": [
+    0.8408,
+    0.15919,
+    0.0
+   ],
+   "nu": 5.0,
+   "sigma": [
+    136,
+    169,
+    208,
+    302
+   ]
+  },
+  {
+   "airport": "LSZH",
+   "round": 1,
+   "loglik": -6.383303662207723,
+   "change": 0.00574793688866466,
+   "share": [
+    0.96851,
+    0.03149
+   ],
+   "nu": 5.0,
+   "sigma": [
+    95,
+    100,
+    120,
+    173
+   ]
+  },
+  {
+   "airport": "LIRF",
+   "round": 2,
+   "loglik": -5.119016947139401,
+   "change": 0.006029843173525079,
+   "share": [
+    0.84279,
+    0.1572,
+    0.0
+   ],
+   "nu": 5.0,
+   "sigma": [
+    133,
+    165,
+    202,
+    292
+   ]
+  },
+  {
+   "airport": "LSZH",
+   "round": 2,
+   "loglik": -6.380749924328009,
+   "change": 0.0024053450489994054,
+   "share": [
+    0.96923,
+    0.03077
+   ],
+   "nu": 5.0,
+   "sigma": [
+    95,
+    99,
+    119,
+    175
+   ]
+  },
+  {
+   "airport": "LIRF",
+   "round": 3,
+   "loglik": -5.118759425303376,
+   "change": 0.004455616246898117,
+   "share": [
+    0.84414,
+    0.15586,
+    0.0
+   ],
+   "nu": 5.0,
+   "sigma": [
+    132,
+    166,
+    202,
+    291
+   ]
+  },
+  {
+   "airport": "LSZH",
+   "round": 3,
+   "loglik": -6.37891233539424,
+   "change": 0.002107457401978383,
+   "share": [
+    0.96968,
+    0.03032
+   ],
+   "nu": 5.0,
+   "sigma": [
+    95,
+    98,
+    120,
+    174
+   ]
+  },
+  {
+   "airport": "LIRF",
+   "round": 4,
+   "loglik": -5.119678397740262,
+   "change": 0.004151169442197844,
+   "share": [
+    0.84485,
+    0.15515,
+    0.0
+   ],
+   "nu": 5.0,
+   "sigma": [
+    133,
+    166,
+    203,
+    290
+   ]
+  },
+  {
+   "airport": "LSZH",
+   "round": 4,
+   "loglik": -6.382099340820124,
+   "change": 0.0020032965309641966,
+   "share": [
+    0.96997,
+    0.03003
+   ],
+   "nu": 5.0,
+   "sigma": [
+    95,
+    99,
+    120,
+    175
+   ]
+  },
+  {
+   "airport": "LIRF",
+   "round": 5,
+   "loglik": -5.118318754179398,
+   "change": 0.004040539277115671,
+   "share": [
+    0.84533,
+    0.15467,
+    0.0
+   ],
+   "nu": 5.0,
+   "sigma": [
+    132,
+    166,
+    202,
+    291
+   ]
+  },
+  {
+   "airport": "LSZH",
+   "round": 5,
+   "loglik": -6.379123641859775,
+   "change": 0.001998292093474411,
+   "share": [
+    0.97014,
+    0.02986
+   ],
+   "nu": 5.0,
+   "sigma": [
+    95,
+    99,
+    119,
+    174
+   ]
+  },
+  {
+   "airport": "LIRF",
+   "round": 6,
+   "loglik": -5.116904993989574,
+   "change": 0.004002921328352311,
+   "share": [
+    0.84582,
+    0.15418,
+    0.0
+   ],
+   "nu": 5.0,
+   "sigma": [
+    133,
+    164,
+    202,
+    292
+   ]
+  },
+  {
+   "airport": "LSZH",
+   "round": 6,
+   "loglik": -6.374227676816195,
+   "change": 0.0019007121341470088,
+   "share": [
+    0.97016,
+    0.02984
+   ],
+   "nu": 5.0,
+   "sigma": [
+    94,
+    99,
+    120,
+    175
+   ]
+  }
+ ],
+ "gates": {
+  "LIRF": 332,
+  "LSZH": 422
+ },
+ "ipw": []
+}
