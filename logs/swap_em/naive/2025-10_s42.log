@@ -1,0 +1,24 @@
+C:\Users\yuqiw\prc2025\research\swap_em\run_dep.py:55: UserWarning: Extension type 'arrow.r.vctrs' is not registered; loading as its storage type.
+
+To avoid this warning, register the extension type or set environment variable 'POLARS_UNKNOWN_EXTENSION_TYPE_BEHAVIOR' to 'load_as_storage' or 'load_as_extension'.
+
+In Polars 2.0, the default behavior will change to 'load_as_extension'.
+  .collect())
+[    4s] train 2025-02..2025-12 (1,554,954 rows), early stopping on 2025-06
+[    4s]   scanner: Swap(apt='LIRF', kind='copy', ref='SCHED_TIME_UTC_mvt', offset=0, share=0.15886360300629598, in_band=0.8607101657981374)
+[    4s]   scanner: Swap(apt='LSZH', kind='copy', ref='SCHED_TIME_UTC_mvt', offset=180, share=0.03310543931040034, in_band=0.8217673285024578)
+[    6s] features (1554954, 67)
+[  265s] clean head direct: 3288 rounds
+[ 1036s] clean head flip: 8000 rounds
+[ 1165s] head EDDF: direct  direct 174.3  flip 898.5
+[ 1165s] head EDDM: direct  direct 176.3  flip 188.2
+[ 1165s] head EGLL: direct  direct 240.8  flip 254.4
+[ 1165s] head EHAM: direct  direct 157.9  flip 385.8
+[ 1165s] head LEBL: direct  direct 191.3  flip 233.8
+[ 1165s] head LEMD: direct  direct 184.2  flip 194.6
+[ 1165s] head LFPG: direct  direct 264.1  flip 564.1
+[ 1165s] head LIRF: flip  direct 1325.6  flip 1003.1
+[ 1165s] head LSZH: direct  direct 178.2  flip 334.3
+[ 1165s] head LTFM: direct  direct 224.6  flip 253.9
+[ 1293s] done -> C:\Users\yuqiw\prc2025\cache\swap_em\naive_2025-10.parquet
+-> C:\Users\yuqiw\prc2025\cache\swap_em\naive\2025-10_s42.parquet

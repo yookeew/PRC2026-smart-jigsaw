@@ -1,0 +1,87 @@
+== checks
+
+  holdout: naive's own head choice: LIRF=flip  (all others direct)
+  2025-02: naive's own head choice: LIRF=flip  (all others direct)
+  2025-08: naive's own head choice: LIRF=flip  (all others direct)
+  2025-10: naive's own head choice: LIRF=flip  (all others direct)
+  EM rows whose head differs from the hand choice: none
+  LIRF rows with no SCHED (naive/EM flip falls back to direct; hand gives the flip value): 0
+  rows by split: 2025-02=143,697, 2025-08=191,142, 2025-10=185,654, holdout=344,339
+
+== VERDICT: same EM swap layer on every base (hand base + EM layer, naive + EM layer, EM)
+
+-- pooled over 4 splits, EM layer
+slice                       rows hand base    naive EM clean       cleaning: EM clean - naive     encodings: naive - hand base
+ALL                      864,832     290.5    290.7    289.5      -1.14 [  -1.98,   -0.28]      +0.22 [  -0.09,   +0.63]
+ALL, labels <= 5 h       864,780     261.1    261.3    259.9      -1.44 [  -2.37,   -0.51]      +0.22 [  -0.12,   +0.66]
+LIRF                      66,832     569.3    569.1    559.2      -9.88 [ -14.18,   -5.50]      -0.26 [  -0.95,   +0.42]
+LIRF, labels <= 5 h       66,783     521.7    521.3    509.4     -11.90 [ -16.28,   -7.61]      -0.42 [  -1.19,   +0.36]
+LIRF NM-matched           66,065     391.0    391.0    386.7      -4.31 [  -6.87,   -1.65]      +0.00 [  -0.69,   +0.69]
+LSZH                      56,202     196.1    196.3    195.3      -0.98 [  -1.75,   -0.37]      +0.15 [  -0.24,   +0.53]
+
+-- holdout, EM layer
+slice                       rows hand base    naive EM clean       cleaning: EM clean - naive     encodings: naive - hand base
+ALL                      344,339     334.8    334.9    333.5      -1.39 [  -2.56,   -0.45]      +0.03 [  -0.20,   +0.27]
+ALL, labels <= 5 h       344,308     272.9    272.9    271.0      -1.95 [  -3.01,   -0.86]      -0.01 [  -0.29,   +0.26]
+LIRF                      26,528     657.3    657.3    648.1      -9.21 [ -16.05,   -3.11]      -0.06 [  -1.17,   +1.08]
+LIRF, labels <= 5 h       26,499     573.7    573.2    561.2     -12.02 [ -18.65,   -5.54]      -0.41 [  -1.67,   +0.90]
+LIRF NM-matched           26,131     408.3    408.5    405.6      -2.93 [  -7.93,   +1.94]      +0.20 [  -0.67,   +1.11]
+LSZH                      22,289     206.9    207.0    206.1      -0.92 [  -2.49,   +0.17]      +0.11 [  -0.65,   +0.90]
+
+-- 2025-02, EM layer
+slice                       rows hand base    naive EM clean       cleaning: EM clean - naive     encodings: naive - hand base
+ALL                      143,697     279.9    281.1    282.7      +1.67 [  -0.85,   +4.05]      +1.18 [  -0.52,   +3.19]
+ALL, labels <= 5 h       143,692     275.9    277.1    278.7      +1.65 [  -0.97,   +4.03]      +1.18 [  -0.55,   +3.16]
+LIRF                      10,703     363.8    362.2    353.4      -8.78 [ -15.95,   -2.17]      -1.58 [  -3.62,   +0.48]
+LIRF, labels <= 5 h       10,699     362.1    360.5    351.1      -9.43 [ -16.44,   -3.24]      -1.57 [  -3.66,   +0.53]
+LIRF NM-matched           10,645     314.0    312.9    299.8     -13.19 [ -17.59,   -8.85]      -1.05 [  -3.15,   +1.01]
+LSZH                       9,020     243.4    243.3    242.9      -0.41 [  -0.95,   -0.07]      -0.12 [  -1.40,   +0.58]
+
+-- 2025-08, EM layer
+slice                       rows hand base    naive EM clean       cleaning: EM clean - naive     encodings: naive - hand base
+ALL                      191,142     262.7    262.6    259.4      -3.15 [  -5.16,   -1.14]      -0.08 [  -0.36,   +0.19]
+ALL, labels <= 5 h       191,130     255.5    255.5    252.0      -3.47 [  -5.79,   -1.37]      -0.07 [  -0.37,   +0.21]
+LIRF                      15,459     616.9    616.7    601.5     -15.20 [ -25.18,   -4.91]      -0.18 [  -1.53,   +0.95]
+LIRF, labels <= 5 h       15,447     578.8    578.7    561.2     -17.51 [ -27.84,   -7.50]      -0.13 [  -1.70,   +1.18]
+LIRF NM-matched           15,262     420.4    419.9    416.7      -3.22 [  -8.85,   +2.15]      -0.42 [  -2.00,   +1.20]
+LSZH                      12,605     172.7    173.4    171.5      -1.92 [  -4.00,   -0.35]      +0.74 [  +0.25,   +1.29]
+
+-- 2025-10, EM layer
+slice                       rows hand base    naive EM clean       cleaning: EM clean - naive     encodings: naive - hand base
+ALL                      185,654     231.1    231.3    230.4      -0.87 [  -2.49,   +0.54]      +0.19 [  -0.15,   +0.52]
+ALL, labels <= 5 h       185,650     230.8    231.0    230.1      -0.93 [  -2.43,   +0.51]      +0.18 [  -0.17,   +0.53]
+LIRF                      14,142     453.0    452.9    447.2      -5.71 [ -14.93,   +3.90]      -0.13 [  -1.90,   +1.71]
+LIRF, labels <= 5 h       14,138     451.2    451.1    444.9      -6.14 [ -14.92,   +2.83]      -0.16 [  -1.92,   +1.68]
+LIRF NM-matched           14,027     377.5    378.2    375.2      -3.03 [  -5.95,   -0.34]      +0.78 [  -0.99,   +2.42]
+LSZH                      12,288     155.6    155.6    154.8      -0.79 [  -1.28,   -0.26]      -0.07 [  -0.54,   +0.37]
+
+== robustness: same hand echo layer on every base
+
+-- pooled over 4 splits, hand layer
+slice                       rows hand base    naive EM clean       cleaning: EM clean - naive     encodings: naive - hand base
+ALL                      864,832     290.1    290.4    289.4      -0.94 [  -1.78,   -0.12]      +0.22 [  -0.09,   +0.64]
+ALL, labels <= 5 h       864,780     260.5    260.7    259.5      -1.23 [  -2.18,   -0.32]      +0.21 [  -0.13,   +0.65]
+LIRF                      66,832     568.5    568.4    559.9      -8.50 [ -13.16,   -4.14]      -0.08 [  -0.82,   +0.62]
+LIRF, labels <= 5 h       66,783     519.5    519.2    508.7     -10.52 [ -15.15,   -6.04]      -0.32 [  -1.11,   +0.46]
+LIRF NM-matched           66,065     390.3    390.4    386.9      -3.46 [  -6.41,   -0.58]      +0.03 [  -0.71,   +0.75]
+LSZH                      56,202     196.0    196.2    195.3      -0.83 [  -1.56,   -0.23]      +0.15 [  -0.23,   +0.52]
+
+== bare bases, no layer (NOT a fair test of cleaning; for reference only)
+
+-- pooled over 4 splits, no layer
+slice                       rows hand base    naive EM clean       cleaning: EM clean - naive     encodings: naive - hand base
+ALL                      864,832     308.8    310.3    327.1     +16.82 [ +13.65,  +20.33]      +1.52 [  +1.01,   +2.06]
+ALL, labels <= 5 h       864,780     269.5    270.8    287.1     +16.21 [ +13.42,  +19.12]      +1.33 [  +0.87,   +1.82]
+LIRF                      66,832     682.9    690.3    782.7     +92.39 [ +82.51, +102.73]      +7.44 [  +5.48,   +9.35]
+LIRF, labels <= 5 h       66,783     574.5    580.9    672.2     +91.38 [ +81.78, +101.04]      +6.37 [  +4.56,   +8.08]
+LIRF NM-matched           66,065     396.3    402.0    457.1     +55.09 [ +49.77,  +60.49]      +5.64 [  +4.10,   +7.26]
+LSZH                      56,202     196.0    196.2    195.4      -0.78 [  -1.52,   -0.16]      +0.16 [  -0.24,   +0.54]
+
+-- seed check, holdout, layer _L: naive seed 7 vs seed 42, and the encodings contrast under each seed
+slice                                    s7 - s42          naive42 - hand base           naive7 - hand base
+ALL                      -0.23 [  -0.62,   +0.15]     +0.03 [  -0.20,   +0.26]     -0.21 [  -0.66,   +0.24]
+ALL, labels <= 5 h       +0.13 [  -0.16,   +0.45]     -0.01 [  -0.29,   +0.28]     +0.12 [  -0.26,   +0.49]
+LIRF                     +0.27 [  -1.75,   +2.21]     -0.06 [  -1.14,   +1.04]     +0.20 [  -2.05,   +2.51]
+LIRF, labels <= 5 h      +2.09 [  +0.68,   +3.60]     -0.41 [  -1.67,   +0.87]     +1.68 [  +0.01,   +3.34]
+LIRF NM-matched          +1.29 [  -0.31,   +2.80]     +0.20 [  -0.72,   +1.11]     +1.49 [  -0.27,   +3.27]
+LSZH                     -0.51 [  -1.59,   +0.42]     +0.11 [  -0.64,   +0.82]     -0.41 [  -0.89,   +0.08]

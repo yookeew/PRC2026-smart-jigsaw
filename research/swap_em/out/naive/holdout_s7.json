@@ -1,0 +1,82 @@
+{
+ "train_months": [
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12"
+ ],
+ "valid": "2025-06",
+ "heads": {
+  "direct": 2751,
+  "flip": 7999
+ },
+ "choice": [
+  {
+   "airport": "EDDF",
+   "rmse_direct": 173.3,
+   "rmse_flip": 878.7,
+   "head": "direct"
+  },
+  {
+   "airport": "EDDM",
+   "rmse_direct": 176.5,
+   "rmse_flip": 182.5,
+   "head": "direct"
+  },
+  {
+   "airport": "EGLL",
+   "rmse_direct": 240.2,
+   "rmse_flip": 252.8,
+   "head": "direct"
+  },
+  {
+   "airport": "EHAM",
+   "rmse_direct": 156.8,
+   "rmse_flip": 389.2,
+   "head": "direct"
+  },
+  {
+   "airport": "LEBL",
+   "rmse_direct": 190.1,
+   "rmse_flip": 234.0,
+   "head": "direct"
+  },
+  {
+   "airport": "LEMD",
+   "rmse_direct": 183.4,
+   "rmse_flip": 193.6,
+   "head": "direct"
+  },
+  {
+   "airport": "LFPG",
+   "rmse_direct": 263.1,
+   "rmse_flip": 566.1,
+   "head": "direct"
+  },
+  {
+   "airport": "LIRF",
+   "rmse_direct": 1326.2,
+   "rmse_flip": 1004.7,
+   "head": "flip"
+  },
+  {
+   "airport": "LSZH",
+   "rmse_direct": 177.2,
+   "rmse_flip": 335.7,
+   "head": "direct"
+  },
+  {
+   "airport": "LTFM",
+   "rmse_direct": 223.4,
+   "rmse_flip": 254.0,
+   "head": "direct"
+  }
+ ],
+ "seconds": 1426
+}

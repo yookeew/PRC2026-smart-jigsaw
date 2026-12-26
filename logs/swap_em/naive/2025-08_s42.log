@@ -1,0 +1,25 @@
+C:\Users\yuqiw\prc2025\research\swap_em\run_dep.py:55: UserWarning: Extension type 'arrow.r.vctrs' is not registered; loading as its storage type.
+
+To avoid this warning, register the extension type or set environment variable 'POLARS_UNKNOWN_EXTENSION_TYPE_BEHAVIOR' to 'load_as_storage' or 'load_as_extension'.
+
+In Polars 2.0, the default behavior will change to 'load_as_extension'.
+  .collect())
+[    4s] train 2025-02..2025-12 (1,549,446 rows), early stopping on 2025-06
+[    4s]   scanner: Swap(apt='LIRF', kind='copy', ref='SCHED_TIME_UTC_mvt', offset=0, share=0.15914600138539708, in_band=0.8585928582808537)
+[    4s]   scanner: Swap(apt='LIRF', kind='copy', ref='LOBT_flt', offset=-1501, share=0.0010489584861889888, in_band=0.8294727229412432)
+[    4s]   scanner: Swap(apt='LSZH', kind='copy', ref='SCHED_TIME_UTC_mvt', offset=180, share=0.03268614300210147, in_band=0.819203120011284)
+[    7s] features (1549446, 67)
+[  395s] clean head direct: 2307 rounds
+[ 1295s] clean head flip: 8000 rounds
+[ 1419s] head EDDF: direct  direct 173.8  flip 889.4
+[ 1419s] head EDDM: direct  direct 177.3  flip 188.7
+[ 1419s] head EGLL: direct  direct 240.4  flip 256.0
+[ 1419s] head EHAM: direct  direct 157.4  flip 388.6
+[ 1419s] head LEBL: direct  direct 190.7  flip 237.9
+[ 1419s] head LEMD: direct  direct 184.1  flip 197.2
+[ 1419s] head LFPG: direct  direct 265.4  flip 564.5
+[ 1419s] head LIRF: flip  direct 1322.1  flip 1002.2
+[ 1419s] head LSZH: direct  direct 178.4  flip 333.1
+[ 1419s] head LTFM: direct  direct 226.2  flip 257.5
+[ 1545s] done -> C:\Users\yuqiw\prc2025\cache\swap_em\naive_2025-08.parquet
+-> C:\Users\yuqiw\prc2025\cache\swap_em\naive\2025-08_s42.parquet

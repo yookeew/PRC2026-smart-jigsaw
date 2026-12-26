@@ -1,0 +1,38 @@
+rows 2,084,678 (score.py ALL: 2,084,678)
+
+slice                         rows      hand     H_reg  H_noecho   H_clean H_clean_c      EM
+ALL                      2,084,678     273.7     271.4     273.8     271.4     271.4   269.7
+no-swap apts             1,549,874     208.7     205.7     208.9     205.7     205.7   206.1
+  NM-matched             1,534,959     197.2     197.2     197.1     197.1     197.1   197.2
+  NM-unmatched              14,915     725.4     627.1     732.3     631.5     631.5   641.1
+LFPG                       239,491     326.4     323.0     326.4     323.0     323.0   323.2
+  LFPG NM-matched          235,728     241.2     241.2     241.2     241.2     241.2       -
+  LFPG NM-unmatched          3,763    1770.9    1730.4    1770.9    1730.4    1730.4       -
+LIRF                       160,704     564.5     564.5     564.5     564.5     564.5   552.4
+  LIRF NM-matched          159,216     363.9     363.9     363.9     363.9     363.9       -
+  LIRF NM-unmatched          1,488    4499.2    4499.2    4499.2    4499.2    4499.2       -
+LSZH                       134,609     297.0     296.4     297.0     296.4     296.4   296.1
+  LSZH NM-matched          132,545     165.4     165.4     165.4     165.4     165.4       -
+  LSZH NM-unmatched          2,064    1999.2    1992.7    1999.2    1992.7    1992.7       -
+EDDF NM-unmatched            1,956     341.1     309.2     343.4     309.4     309.4       -
+EDDM NM-unmatched            1,010     697.1     580.1     701.2     581.2     581.2       -
+EGLL NM-unmatched            1,414     978.8     932.7     983.5     935.5     935.5       -
+EHAM NM-unmatched            4,083     388.4     344.2     389.5     344.4     344.4       -
+LEBL NM-unmatched            1,862     321.8     296.4     319.9     289.4     289.4       -
+LEMD NM-unmatched              947     285.0     255.3     289.1     255.2     255.2       -
+LTFM NM-unmatched            3,643    1158.5     965.9    1173.2     977.5     977.5       -
+
+variant - hand, RMSE delta in s [95% CI], paired (airport, day) cluster bootstrap
+ALL              H_reg   -2.26 [ -3.80, -1.09]   H_noecho   +0.10 [ -0.02, +0.27]   H_clean   -2.22 [ -3.66, -1.14]   H_clean_c   -2.22 [ -3.67, -1.13]
+no-swap apts     H_reg   -3.09 [ -5.55, -1.17]   H_noecho   +0.17 [ -0.03, +0.45]   H_clean   -3.02 [ -5.33, -1.26]   H_clean_c   -3.02 [ -5.31, -1.27]
+  NM-matched     H_reg   +0.00 [ +0.00, +0.00]   H_noecho   -0.07 [ -0.12, -0.01]   H_clean   -0.07 [ -0.12, -0.00]   H_clean_c   -0.07 [ -0.12, -0.01]
+  NM-unmatched   H_reg  -98.28 [-144.59,-49.31]   H_noecho   +6.95 [ +3.02,+11.20]   H_clean  -93.84 [-135.25,-49.34]   H_clean_c  -93.84 [-135.63,-49.02]
+
+EM's squared-error gain over hand, by slice (from out/score_monthout.txt; RMSEs rounded to 0.1 s)
+slice                          rows   SSE gain   share
+LIRF                        160,704      2.17e9   47.9%
+LSZH                        134,609      0.07e9    1.6%
+LFPG                        239,491      0.50e9   11.0%
+no-swap NM-matched        1,534,959      0.00e9    0.0%
+no-swap NM-unmatched         14,915      1.72e9   37.9%
+ALL                       2,084,678      4.53e9  (slices sum to 98%)
